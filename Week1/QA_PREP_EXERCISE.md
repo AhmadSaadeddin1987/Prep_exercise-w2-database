@@ -1,4 +1,4 @@
-# Prep exercise week 1
+# Prep exercise week 1-
 
 As a preparation step for the upcoming Q&A, you will work through the following exercise. The expected result is a list
 of SQL `CREATE TABLE` statements representing the tables you will design.
